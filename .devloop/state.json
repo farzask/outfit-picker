@@ -1,0 +1,27 @@
+{
+  "devloop": "0.1.0",
+  "node": "requirements",
+  "gates": {
+    "repo_connected": true,
+    "requirements_approved": false,
+    "design_approved": false,
+    "plan_approved": false,
+    "db_ready": false,
+    "release_approved": false
+  },
+  "fable_available": null,
+  "repo": {
+    "url": "https://github.com/farzask/outfit-picker",
+    "default_branch": "main",
+    "pr_tool": "gh"
+  },
+  "tasks": {},
+  "fix_attempts": {},
+  "log": [
+    { "at": "2026-12-25T22:58:03+05:00", "node": "setup", "event": "new project; folder D:\\FARZA\\outfit-picker confirmed by user earlier in this conversation" },
+    { "at": "2026-12-25T22:58:03+05:00", "node": "setup", "event": "tools checked: git 2.56.0, gh 2.103.3 (logged in as farzask), node v24.4.1, python 3.13.17, flutter 3.50.4; android cmdline-tools and licenses missing" },
+    { "at": "2026-12-25T22:58:03+05:00", "node": "setup", "event": "plugins installed (user scope): context7, code-review, security-guidance, superpowers, ponytail; declined: example-skills, playwright" },
+    { "at": "2026-12-25T22:58:03+05:00", "node": "setup", "event": "repo access verified with git ls-remote: https://github.com/farzask/outfit-picker (public, empty)" },
+    { "at": "2026-12-25T22:58:03+05:00", "node": "setup", "event": "gitignore baseline created; setup goes through branch chore/devloop-setup and a PR per user request" }
+  ]
+}
